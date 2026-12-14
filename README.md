@@ -22,9 +22,10 @@ wallets, so this bot only buys where a crowd, not one wallet, is doing the work:
   other buyers in the create slot (not a bundle), no create-slot sells, and the
   curve already holds ≥2 SOL a few slots in. Tiny toe-dip only.
 
-Sizing is asymmetric and fee-aware: small first buys, adds only after price
-steps up 25% from the last buy with flow still positive (losers stay cheap,
-runners earn size, up to a per-position stake and a portfolio exposure cap).
+Sizing is asymmetric and fee-aware: small first buys (a touch larger when
+absorption flow is strong), and only small adds after price has doubled from
+the last buy with flow still positive (losers stay cheap, proven runners earn
+a little more size, up to a per-position stake and a portfolio exposure cap).
 Exits: 18% hard stop, trailing stop (armed at +25%, 35% give-back), partial
 take-profit at 1.8× cost, flow-fade exit, time stop, and a portfolio drawdown
 halt at −18% from peak equity — well inside the 50% guardrail.
